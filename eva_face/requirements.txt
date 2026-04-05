@@ -1,0 +1,23 @@
+# EVA Face Recognition — requirements.txt
+# JetPack 6.x / Jetson AGX Orin
+# Install with: pip install -r requirements.txt
+# DO NOT upgrade numpy or Pillow — pinned for JetPack compatibility.
+
+numpy==1.26.4
+Pillow==10.2.0
+opencv-python>=4.9.0
+scikit-image==0.25.2
+onnx==1.21.0
+onnxruntime==1.21.1
+scipy
+tqdm
+
+# Install these with --no-deps to prevent numpy/Pillow upgrade:
+# pip install --no-deps facenet-pytorch==2.6.0
+# pip install --no-deps insightface
+
+# Pre-installed on JetPack (do NOT reinstall):
+# torch==2.5.0 (Jetson wheel)
+# torchvision==0.20.0
+# tensorrt==10.16.0.72
+# pycuda==2026.1
